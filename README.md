@@ -7,6 +7,7 @@
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=b4e7d8&center=true&vCenter=true&width=680&lines=Freelance+Software+Engineer;Computer+Vision+%26+Edge+AI;Full-stack+web+and+real-time+apps;Distributed+systems+%26+self-hosting;From+Java+Swing+(2022)+to+edge+AI+(2026)" alt="Typing SVG" />
 
 <a href="mailto:mlata6235@gmail.com"><img src="https://img.shields.io/badge/Email-1d2121?style=for-the-badge&logo=gmail&logoColor=b4e7d8" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/michael-lata-418801233/"><img src="https://img.shields.io/badge/LinkedIn-1d2121?style=for-the-badge&logo=linkedin&logoColor=b4e7d8" alt="LinkedIn"/></a>
 <img src="https://hits.sh/github.com/Whiteherobot.svg?style=for-the-badge&label=Profile%20views&color=648887&labelColor=1d2121" alt="Profile views"/>
 
 </div>
@@ -19,12 +20,14 @@ around them — web apps, distributed back-ends and business apps — with tests
 **Now**
 - **Thesis:** MobileNetV3 INT8 recognizing AAC pictograms on an Arduino UNO Q — 92.5 % accuracy, 29.8 ms per image, no cloud.
 - **Pliego:** an Overleaf-style collaborative LaTeX editor (Yjs, CodeMirror, live PDF), self-hosted on my Proxmox homelab.
-- **Endify:** products like a CRM for clinics, a fitness app and a personal finance app (Angular, Next.js, Firebase).
+- **MichiCorp (freelance):** custom software for clients — an AR app in Unity, a client portal with in-app bug reports, and a CRM for clinics (NestJS, Next.js, PostgreSQL).
+- **Pirwa:** 1st place in Ecuador at the Dev3pack Hackathon 2026 — remittances with spending pockets on Solana, built in 48 hours.
 
 **Featured**
 
 | Project | |
 |---|---|
+| [pirwa](https://github.com/Whiteherobot/pirwa) | Remittances with budgets on Solana (React + Anchor). 1st place Ecuador, Dev3pack Hackathon 2026. |
 | [yolo-segmentacion-transito-gpu](https://github.com/Whiteherobot/yolo-segmentacion-transito-gpu) | YOLO11 segmentation, super-resolution and an OpenCV CUDA pipeline in C++, GPU vs CPU. |
 | [esp32-estereo-y-deteccion-ambulancias](https://github.com/Whiteherobot/esp32-estereo-y-deteccion-ambulancias) | Stereo vision with two ESP32-CAMs and ambulance detection with Telegram alerts. |
 | [prediccion-demanda-cafeteria](https://github.com/Whiteherobot/prediccion-demanda-cafeteria) | Demand forecasting for a real coffee shop with SVR and SHAP, FastAPI + Angular. |
